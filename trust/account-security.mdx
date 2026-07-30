@@ -1,0 +1,81 @@
+---
+title: "Account Security, Verification, and Data Protection on 2°"
+sidebarTitle: "Account Security"
+description: "Learn how 2° protects your account with phone verification, one-way password hashing, TLS encryption, and secure Stripe payments."
+---
+
+Your security is not an afterthought on 2°. From the moment you create an account to every payment you make, the platform uses industry-standard protections to keep your identity, data, and financial information safe. Here's exactly what's in place and what it means for you.
+
+## Phone Number Verification
+
+Every 2° account is tied to a verified phone number. When you sign up — or update your number — we send a one-time passcode (OTP) via SMS through Twilio. You must enter that code to confirm ownership of the number before your account becomes active.
+
+This step ensures that every member on the platform has a real, reachable identity — making the network harder to abuse and easier to trust.
+
+<Tip>
+  For an extra layer of security, sign in with Google. Your Google account's own two-factor authentication applies automatically, so you benefit from 2FA without any additional setup on 2°.
+</Tip>
+
+## Password Security
+
+If you choose to sign in with an email and password rather than Google, your password is stored as a **one-way cryptographic hash**. This means:
+
+- 2° never stores your password in plain text.
+- Even if our database were ever accessed without authorization, your actual password could not be recovered from what is stored.
+- We cannot look up or retrieve your password — only you know it.
+
+If you forget your password, use the reset flow to set a new one. There is no "recover password" option because we don't hold that information.
+
+## Encryption in Transit
+
+All data exchanged between your device and 2° is encrypted using **TLS (Transport Layer Security)**. Whether you're browsing listings, sending a message, or submitting a booking request, the connection is encrypted end-to-end so that the data cannot be intercepted or read in transit.
+
+## Payments via Stripe
+
+<CardGroup cols={2}>
+  <Card title="What 2° handles" icon="circle-check">
+    Booking totals, payment confirmation, and receipts — all routed securely through Stripe.
+  </Card>
+  <Card title="What 2° never stores" icon="ban">
+    Your card number, CVV, expiry date, or any raw payment details. We store only a tokenized reference provided by Stripe.
+  </Card>
+</CardGroup>
+
+Stripe is a certified PCI-compliant payment processor. When you enter your card details, that information goes directly to Stripe — 2° never sees or stores it. If your payment method needs to be updated, you enter it fresh through Stripe's secure interface.
+
+## Cookie Policy
+
+2° uses cookies **strictly for session management** — to keep you logged in as you navigate the platform. We do not use tracking cookies, advertising cookies, or any cookies that follow your activity outside of 2°.
+
+<Info>
+  You can clear your session by logging out. Your browser's cookie controls will also clear any active session data.
+</Info>
+
+## Your Data Rights
+
+You have meaningful control over the personal data 2° holds about you. To exercise any of the following rights, email [hello@host2degrees.com](mailto:hello@host2degrees.com):
+
+<CardGroup cols={2}>
+  <Card title="Access" icon="magnifying-glass">
+    Request a copy of the personal data we hold about you.
+  </Card>
+  <Card title="Correction" icon="pen-to-square">
+    Ask us to correct inaccurate or incomplete information.
+  </Card>
+  <Card title="Deletion" icon="trash">
+    Request that your personal data be deleted. See account deletion details below.
+  </Card>
+  <Card title="Portability" icon="file-export">
+    Receive your data in a structured, machine-readable format.
+  </Card>
+</CardGroup>
+
+You may also object to certain processing of your data. Include your full name and the email address on your account when you write to us so we can verify your identity and respond promptly.
+
+## Account Deletion
+
+If you delete your 2° account, your personal data will be **deleted or anonymized within 30 days**. Some data may be retained in anonymized form for platform integrity and safety purposes, but it will no longer be linked to you.
+
+<Note>
+  If you suspect that someone has accessed your account without your permission, contact us immediately at [hello@host2degrees.com](mailto:hello@host2degrees.com). We will help you secure your account and investigate the activity.
+</Note>

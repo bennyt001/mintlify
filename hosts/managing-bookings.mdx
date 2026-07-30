@@ -1,0 +1,78 @@
+---
+title: "Manage Booking Requests and Communicate with Guests"
+sidebarTitle: "Manage Bookings"
+description: "Learn how to review booking requests, see your mutual connection with each guest, accept or decline stays, and message guests on 2°."
+---
+
+Every booking request on 2° comes from someone within your social network — and you stay in control of every decision. You choose who stays in your home, communicate directly with guests through the platform, and only get charged the platform fee when you confirm a stay. This guide explains the full booking flow from first notification to confirmed stay.
+
+## How Booking Requests Arrive
+
+When a guest requests your listing, you receive a notification from 2°. You can review all pending requests at any time from your [listings dashboard](https://www.host2degrees.com/listings). Each request shows you:
+
+<CardGroup cols={2}>
+  <Card title="Guest Profile" icon="user">
+    The guest's name, profile information, and any details they've shared about their trip.
+  </Card>
+  <Card title="Mutual Connection" icon="people-arrows">
+    The person in your network who connects you to the guest — so you always know who vouches for them.
+  </Card>
+  <Card title="Stay Details" icon="calendar-days">
+    Requested check-in and check-out dates, number of guests, and any message from the requester.
+  </Card>
+  <Card title="Payout Estimate" icon="money-bill-wave">
+    Your estimated payout for the stay after the platform fee is deducted.
+  </Card>
+</CardGroup>
+
+## Seeing Your Mutual Connection
+
+One of 2°'s core features is social transparency. Before you decide whether to accept a request, the platform surfaces exactly who in your network connects you to this guest. If the guest is a 1° connection, you know them directly. If they are a 2° connection, you can see the specific mutual friend who links you — giving you meaningful social context that no traditional platform provides.
+
+<Info>
+  You can reach out to your mutual connection through your own channels if you'd like a personal reference before confirming. 2° surfaces the connection so you have the context you need to decide with confidence.
+</Info>
+
+## Reviewing, Accepting, and Declining Requests
+
+<Steps>
+  <Step title="Open the booking request">
+    Navigate to your [dashboard](https://www.host2degrees.com/listings) and select the pending request. Review the guest profile, the mutual connection, the requested dates, and any message the guest has sent.
+  </Step>
+  <Step title="Message the guest if needed">
+    Use 2°'s in-platform messaging to ask questions before you decide. You might want to confirm the number of guests, the purpose of the trip, or any specific details about the stay. All messages are kept within the 2° platform.
+  </Step>
+  <Step title="Accept or decline">
+    Once you're ready, select **Accept** or **Decline**. You are never required to accept any request — the decision is entirely yours. If you accept, the guest's payment is captured and both of you receive a confirmation. If you decline, the Stripe authorization on the guest's card is released and they are not charged.
+  </Step>
+  <Step title="Prepare for the stay">
+    After confirming, continue using in-platform messaging to share check-in instructions, access details, parking information, or anything else the guest needs to arrive smoothly.
+  </Step>
+</Steps>
+
+## Payment Timing
+
+2° uses Stripe to handle all payments. Understanding how the authorization and capture flow works helps you know what to expect:
+
+- **At the time of the booking request** — Stripe places an authorization hold on the guest's payment method. No money is transferred at this point.
+- **When you confirm the request** — Stripe captures the payment. The platform fee is deducted automatically, and your payout is scheduled.
+- **If you decline or the request expires** — The authorization is released. The guest's card is never charged.
+
+<Note>
+  If you decline a request before confirming it, the Stripe authorization hold on the guest's payment method is released automatically. The guest is not charged anything. There is no penalty for declining a request.
+</Note>
+
+## In-Platform Messaging
+
+All communication between hosts and guests happens inside 2°. Use messaging to:
+
+- Ask clarifying questions before accepting a request
+- Share check-in instructions, door codes, or parking details after confirming
+- Coordinate early check-in or late check-out
+- Address any issues that come up during the stay
+
+Keeping communication on-platform ensures there's a clear record of everything discussed, which is helpful if any questions arise after checkout. You can access your message threads from the bookings section of your [dashboard](https://www.host2degrees.com/listings).
+
+<Tip>
+  Responding to requests promptly — ideally within a few hours — signals to guests that you're an attentive host and makes them more likely to book with you again.
+</Tip>

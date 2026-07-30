@@ -1,0 +1,92 @@
+{
+  "projectType": "saas",
+  "projectName": "2° (Two Degrees)",
+  "projectDescription": "A private, trust-based home-sharing platform that connects hosts and guests through friends-of-friends social networks.",
+  "theme": "almond",
+  "primaryColor": "#1c3c4c",
+  "lightColor": "#ae7e8e",
+  "darkColor": "#8c9ca4",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Guide",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "how-it-works",
+              "creating-your-account"
+            ]
+          },
+          {
+            "group": "For Hosts",
+            "pages": [
+              "hosts/listing-your-space",
+              "hosts/managing-bookings",
+              "hosts/payments-and-payouts",
+              "hosts/host-rules-and-settings"
+            ]
+          },
+          {
+            "group": "For Guests",
+            "pages": [
+              "guests/finding-a-stay",
+              "guests/booking-a-stay",
+              "guests/cancellations-and-refunds"
+            ]
+          },
+          {
+            "group": "Trust & Safety",
+            "pages": [
+              "trust/social-network",
+              "trust/account-security",
+              "trust/community-guidelines"
+            ]
+          },
+          {
+            "group": "Support",
+            "pages": [
+              "support/faq",
+              "support/contact"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Policies",
+        "groups": [
+          {
+            "group": "Legal",
+            "pages": [
+              "policies/terms-of-service",
+              "policies/privacy-policy"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Friends-of-friends guest network — every guest is within two degrees of the host",
+    "Mutual connection surfacing — see exactly who vouches for a guest before accepting",
+    "Host-controlled bookings — accept or decline any request, always in control",
+    "Google and email sign-in with SMS phone verification",
+    "Stripe-powered payments with per-booking platform fee",
+    "Host-set cancellation policies",
+    "In-platform messaging between hosts and guests",
+    "Private, members-only community with confidentiality pledge"
+  ],
+  "publicApiSurface": [
+    "Sign up / Sign in (Google OAuth or email)",
+    "Create and manage a listing (property address, photos, descriptions, pricing, availability)",
+    "Browse listings within your social network",
+    "Request a booking (travel dates, guest notes)",
+    "Accept or decline a booking request",
+    "Payments via Stripe (authorization on request, capture on confirmation)",
+    "Payout settings for hosts",
+    "In-platform messaging (host ↔ guest)",
+    "Support contact channel",
+    "Account deletion and data export (GDPR rights)"
+  ]
+}
