@@ -1,6 +1,6 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "name": "2° Two Degrees",
+  "name": "2°",
   "theme": "almond",
   "colors": {
     "primary": "#1c3c4c",
@@ -9,62 +9,52 @@
   },
   "favicon": "/favicon.svg",
   "navigation": {
-    "tabs": [
+    "groups": [
       {
-        "tab": "Guide",
-        "groups": [
-          {
-            "group": "Get Started",
-            "pages": [
-              "introduction",
-              "how-it-works",
-              "creating-your-account"
-            ]
-          },
-          {
-            "group": "For Hosts",
-            "pages": [
-              "hosts/listing-your-space",
-              "hosts/managing-bookings",
-              "hosts/payments-and-payouts",
-              "hosts/host-rules-and-settings"
-            ]
-          },
-          {
-            "group": "For Guests",
-            "pages": [
-              "guests/finding-a-stay",
-              "guests/booking-a-stay",
-              "guests/cancellations-and-refunds"
-            ]
-          },
-          {
-            "group": "Trust & Safety",
-            "pages": [
-              "trust/social-network",
-              "trust/account-security",
-              "trust/community-guidelines"
-            ]
-          },
-          {
-            "group": "Support",
-            "pages": [
-              "support/faq",
-              "support/contact"
-            ]
-          }
+        "group": "Get Started",
+        "pages": [
+          "introduction",
+          "how-it-works",
+          "creating-your-account"
         ]
       },
       {
-        "tab": "Policies",
-        "groups": [
-          {
-            "group": "Legal",
-            "pages": [
-              "policies/terms-of-service",
-              "policies/privacy-policy"
-            ]
-          }
+        "group": "Support",
+        "pages": [
+          "support/faq",
+          "support/contact"
+        ]
+      },
+      {
+        "group": "For Hosts",
+        "pages": [
+          "hosts/listing-your-space",
+          "hosts/managing-bookings",
+          "hosts/payments-and-payouts",
+          "hosts/host-rules-and-settings"
+        ]
+      },
+      {
+        "group": "For Guests",
+        "pages": [
+          "guests/finding-a-stay",
+          "guests/booking-a-stay",
+          "guests/cancellations-and-refunds"
+        ]
+      },
+      {
+        "group": "Legal",
+        "pages": [
+          "policies/terms-of-service",
+          "policies/privacy-policy"
+        ]
+      },
+      {
+        "group": "Trust & Safety",
+        "pages": [
+          "trust/social-network",
+          "trust/account-security",
+          "trust/community-guidelines"
         ]
       }
     ]
@@ -75,5 +65,9 @@
       "label": "Join 2°",
       "href": "https://www.host2degrees.com/signup"
     }
+  },
+  "appearance": {
+    "default": "light",
+    "strict": true
   }
 }
