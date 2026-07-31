@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="11.5" fill="#1C3A4A"/>
+  <text x="9.17" y="48.80" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="48" font-weight="300" fill="#F8F6F2" letter-spacing="0.5">2</text>
+  <ellipse cx="44.93" cy="19.30" rx="2.40" ry="4.32" fill="#B07B8A" fill-opacity="0.92" transform="rotate(0 44.93 21.68)"/>
+  <ellipse cx="44.93" cy="19.30" rx="2.40" ry="4.32" fill="#B07B8A" fill-opacity="0.92" transform="rotate(72 44.93 21.68)"/>
+  <ellipse cx="44.93" cy="19.30" rx="2.40" ry="4.32" fill="#B07B8A" fill-opacity="0.92" transform="rotate(144 44.93 21.68)"/>
+  <ellipse cx="44.93" cy="19.30" rx="2.40" ry="4.32" fill="#B07B8A" fill-opacity="0.92" transform="rotate(216 44.93 21.68)"/>
+  <ellipse cx="44.93" cy="19.30" rx="2.40" ry="4.32" fill="#B07B8A" fill-opacity="0.92" transform="rotate(288 44.93 21.68)"/>
+  <circle cx="44.93" cy="21.68" r="1.56" fill="#1C3A4A"/>
+</svg>
