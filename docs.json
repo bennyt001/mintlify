@@ -69,5 +69,10 @@
   "appearance": {
     "default": "light",
     "strict": true
+  },
+  "logo": {
+    "light": "/images/mark-light.svg",
+    "dark": "/images/mark-dark.svg",
+    "href": "https://www.host2degrees.com/"
   }
 }
